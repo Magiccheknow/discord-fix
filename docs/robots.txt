@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magiccheknow.github.io/discord-fix/sitemap.xml
